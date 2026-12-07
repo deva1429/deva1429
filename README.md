@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0891b2&height=180&section=header&text=Deva%20J&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Development%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+Information+Technology+Student;Learning+Python+%26+Data+Structures;Exploring+Full-Stack+Development;Building+my+way+towards+SDE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+Information+Technology+Student;Practising+DSA+with+Python;Exploring+Full-Stack+Development;Building+my+way+towards+SDE" alt="Typing SVG" />
 </a>
 
 <p>
@@ -21,14 +21,14 @@
 
 - 🎓 B.Tech Information Technology student.
 - 💻 Working towards becoming a **Software Development Engineer (SDE)**.
-- 🐍 Strengthening my Python and problem-solving foundations.
+- 🐍 Python — learned and using it for problem-solving.
 - 🧠 Currently focused on Data Structures & Algorithms.
-- 🌱 Exploring JavaScript and modern full-stack development.
+- 🌱 JavaScript — currently learning; React is my next step.
 - 🎯 Interested in building useful, real-world software.
 
 ## 🛠️ Tech Stack
 
-**Currently working with / learning**
+**Skills and current learning**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Tech stack icons"/>
@@ -38,9 +38,9 @@
 
 | Area | Focus |
 |---|---|
-| Programming | Python |
-| Problem Solving | Data Structures & Algorithms |
-| Web Development | JavaScript → React |
+| Programming | Python — learned |
+| Problem Solving | DSA with Python — currently learning |
+| Web Development | HTML & CSS — fundamentals; JavaScript — learning; React — planned |
 | Developer Workflow | Git & GitHub |
 | Goal | Build strong, practical software projects |
 
